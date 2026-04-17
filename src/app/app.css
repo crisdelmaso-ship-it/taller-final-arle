@@ -1,0 +1,45 @@
+
+/* Añadir al final de src/app/app.css */
+
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-info {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.user-info small {
+  opacity: 0.6;
+}
+
+.btn-logout {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-logout:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.btn-login-nav {
+  background: #dd0031;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.btn-login-nav:hover {
+  background: #b8002a;
+}
+

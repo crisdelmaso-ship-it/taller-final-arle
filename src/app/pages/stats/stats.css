@@ -1,0 +1,142 @@
+/* src/app/pages/stats/stats.component.css */
+
+.stats-container {
+  padding: 20px;
+}
+
+h2 {
+  color: #1a237e;
+  margin-bottom: 24px;
+}
+
+/* GRID DE ESTADÍSTICAS */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* COLORES DE TARJETAS */
+.stat-card.blue {
+  border-top: 4px solid #1565c0;
+}
+
+.stat-card.green {
+  border-top: 4px solid #2e7d32;
+}
+
+.stat-card.orange {
+  border-top: 4px solid #ef6c00;
+}
+
+.stat-card.purple {
+  border-top: 4px solid #6a1b9a;
+}
+
+.stat-number {
+  display: block;
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a237e;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #888;
+}
+
+/* SECCIONES */
+.sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h3 {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+/* BARRAS DE GÉNERO */
+.genre-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.genre-name {
+  width: 80px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bar-container {
+  flex: 1;
+  height: 20px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1565c0, #42a5f5);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.genre-count {
+  width: 30px;
+  text-align: right;
+  font-weight: 700;
+  color: #1565c0;
+}
+
+/* TOP LIBROS */
+.top-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.top-rank {
+  width: 40px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #f9a825;
+}
+
+.top-title {
+  display: block;
+  font-weight: 600;
+  color: #1565c0;
+  text-decoration: none;
+}
+
+.top-title:hover {
+  text-decoration: underline;
+}
+
+.top-author {
+  font-size: 13px;
+  color: #888;
+}
